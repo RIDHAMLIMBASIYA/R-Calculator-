@@ -1,0 +1,6 @@
+{
+  "name": "R Calculator",
+  "description": "A stylish, anime-themed calculator featuring vibrant 2D animations on button presses, custom particle effects, and clear, highly legible numbers under a cyberpunk or fantasy aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
